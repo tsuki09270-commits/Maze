@@ -1,1 +1,0 @@
-@/workspace/amber-corridor/js/three.js
