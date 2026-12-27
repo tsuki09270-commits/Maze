@@ -7,7 +7,8 @@
 - `index.html` 畫面
 - `style.css` 樣式
 - `script.js` 迷宮、碰撞、操作
-- `vendor/three.js` Three.js r188（MIT）
+- `js/three.js`：Three.js r188（MIT）
+- `.nojekyll`：叫 GitHub Pages 不要動這些檔。資料夾若叫 `vendor`，Pages 會整夾丟掉，頁面就會出現紅字。
 
 ## 操作
 
