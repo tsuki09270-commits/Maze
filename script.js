@@ -1,4 +1,4 @@
-/* 琥珀迴廊 — 直接由 index.html 載入，依賴同層 vendor/three.js */
+/* 琥珀迴廊 — 由 index.html 載入同層的 js/three.js */
 (function () {
   const COLS = 11;
   const ROWS = 11;
@@ -38,7 +38,7 @@
   }
 
   if (!canvas || !map || typeof THREE === "undefined") {
-    fail("Three.js 沒有載入，請確認 vendor/three.js 跟這頁在一起。");
+    fail("畫面引擎沒載入。js/three.js 要跟 index.html 放在一起。");
     return;
   }
 
