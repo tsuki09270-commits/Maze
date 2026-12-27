@@ -1,4 +1,6 @@
-/* 琥珀迴廊 — 由 index.html 載入同層的 js/three.js */
+/* 琥珀迴廊 — Three.js 由 GitHub Pages 連網載入，不必把引擎檔塞進倉庫 */
+import * as THREE from "three";
+
 (function () {
   const COLS = 11;
   const ROWS = 11;
@@ -37,8 +39,8 @@
     startBtn.disabled = true;
   }
 
-  if (!canvas || !map || typeof THREE === "undefined") {
-    fail("畫面引擎沒載入。js/three.js 要跟 index.html 放在一起。");
+  if (!canvas || !map) {
+    fail("畫面沒準備好。");
     return;
   }
 

@@ -99,7 +99,17 @@
       </div>
     </div>
 
-    <script src="js/three.js"></script>
-    <script src="script.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js"
+        }
+      }
+    </script>
+    <script
+      type="module"
+      src="script.js"
+      onerror="var el=document.getElementById('boot-error');if(el){el.hidden=false;el.textContent='畫面引擎沒載入。請連上網路後重新整理。';}"
+    ></script>
   </body>
 </html>

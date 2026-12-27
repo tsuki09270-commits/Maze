@@ -7,8 +7,7 @@
 - `index.html` 畫面
 - `style.css` 樣式
 - `script.js` 迷宮、碰撞、操作
-- `js/three.js`：Three.js r188（MIT）
-- `.nojekyll`：叫 GitHub Pages 不要動這些檔。資料夾若叫 `vendor`，Pages 會整夾丟掉，頁面就會出現紅字。
+- 畫面引擎是 Three.js r188，由頁面連到 jsDelivr 載入，所以 GitHub Pages 不用再放那個超大檔。
 
 ## 操作
 
